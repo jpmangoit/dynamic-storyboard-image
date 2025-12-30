@@ -4,6 +4,8 @@ from engine.layout_physics import compute_layout
 from engine.renderer import render
 import os
 
+import utils.transport
+import utils.session
 def main():
     """
     Fixed 8-product storyboard generation pipeline.
